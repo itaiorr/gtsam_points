@@ -155,7 +155,7 @@ void IncrementalFixedLagSmootherExtWithFallback::fallback_smoother() const {
 
   // Find basic value statistics
   std::unordered_map<char, double> min_stamps;
-  std::unordered_map<char, std::pair<size_t, size_t>> minmax_ids;
+  std::unordered_map<char, std::pair<std::uint64_t, std::uint64_t>> minmax_ids;
   for (const auto& value : values) {
     const auto found = stamps.find(value.key);
     if (found == stamps.end()) {
